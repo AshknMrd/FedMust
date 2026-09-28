@@ -259,7 +259,7 @@ The qualitative example below compares the outputs from the task-specific client
 
 ## 📖 Citation
 
-The method was developed at the [CIMORe](https://www.ntnu.edu/isb/mr-cancer) – Cancer Imaging and Multi-Omics Research Group at the Norwegian University of Science and Technology (NTNU) in Trondheim, Norway. For detailed information about the method, please read the accompanying [arXiv paper](https://arxiv.com). If you use this work, please cite:
+The method was developed at the [CIMORe](https://www.ntnu.edu/isb/mr-cancer) – Cancer Imaging and Multi-Omics Research Group at the Norwegian University of Science and Technology (NTNU) in Trondheim, Norway. For detailed information about the method, please read the accompanying [arXiv paper](https://arxiv.org/abs/2609.24627). If you use this work, please cite:
 
 ```bibtex
 @article{moradi2026fedmust,
