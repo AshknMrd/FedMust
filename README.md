@@ -263,12 +263,10 @@ The method was developed at the [CIMORe](https://www.ntnu.edu/isb/mr-cancer) –
 
 ```bibtex
 @article{moradi2026fedmust,
-  title={...},
-  author={...},
-  journal={...},
-  pages={...},
-  year={...},
-  publisher={...}
+  title={FedMust: Semi-supervised Multi-task Student-Teacher Federated Learning for Multi-organ CT Segmentation},
+  author={Moradi, Ashkan and Abrahamsen, Bendik Skarre and Elschot, Mattijs},
+  journal={arXiv preprint arXiv:2609.24627},
+  year={2026}
 }
 ```
 
